@@ -1,5 +1,5 @@
 ---
-name: User Stories Template
+name: User Stories 
 about: This is the structure used for user stories
 title: ''
 labels: ''
